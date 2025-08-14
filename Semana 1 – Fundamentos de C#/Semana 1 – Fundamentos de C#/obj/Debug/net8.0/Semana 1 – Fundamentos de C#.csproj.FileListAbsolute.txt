@@ -1,0 +1,14 @@
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\bin\Debug\net8.0\Semana 1 – Fundamentos de C#.exe
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\bin\Debug\net8.0\Semana 1 – Fundamentos de C#.deps.json
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\bin\Debug\net8.0\Semana 1 – Fundamentos de C#.runtimeconfig.json
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\bin\Debug\net8.0\Semana 1 – Fundamentos de C#.dll
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\bin\Debug\net8.0\Semana 1 – Fundamentos de C#.pdb
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.AssemblyInfoInputs.cache
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.AssemblyInfo.cs
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.csproj.CoreCompileInputs.cache
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.dll
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\refint\Semana 1 – Fundamentos de C#.dll
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.pdb
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\Semana 1 – Fundamentos de C#.genruntimeconfig.cache
+D:\CSHARP\Semana 1 – Fundamentos de C#\Semana 1 – Fundamentos de C#\obj\Debug\net8.0\ref\Semana 1 – Fundamentos de C#.dll
